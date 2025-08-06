@@ -1,0 +1,7 @@
+.container {
+  width: 100%; /* Đảm bảo container chiếm toàn bộ chiều ngang */
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Chia 3 cột bằng nhau */
+  padding: 120px;
+  box-sizing: border-box;
+}

@@ -1,0 +1,65 @@
+.navbar {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  background-color: #dd052c;
+  padding: 20px;
+}
+
+.logo img {
+  width: 90px;
+  height: 90px;
+}
+
+.menu {
+  width: 100%;
+  list-style: none; //xóa hết dấu chấm, số
+  display: flex;
+  justify-content: flex-start;
+  margin: 0;
+}
+
+.menu li a {
+  text-decoration: none; //luôn là chữ thường
+  width: 99px;
+  height: 44px;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 8px 12px;
+  border-top-right-radius: 8px;
+  border-top-left-radius: 8px;
+  transition: background-color 0.3s;
+  padding-bottom: 15px;
+}
+
+.menu li a:hover {
+  color: #dd052c;
+  background-color: #f4d2d6;
+}
+
+.menu li a.active {
+  background-color: #f4d2d6; /* ô nền khác cho mục đang chọn */
+  color: #dd052c;
+}
+.pickup {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+.pickup button {
+  border-radius: 15px;
+  border: none;
+  font-size: 20px;
+  font-weight: 900;
+  color: black;
+  background-color: rgb(255, 213, 0);
+  width: 111px;
+  height: 40px;
+  text-align: center;
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+.pickup img {
+  height: 40px;
+}

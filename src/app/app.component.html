@@ -1,0 +1,6 @@
+<app-top-bar></app-top-bar>
+<div class="container">
+  @for (item of product; track item.id) {
+  <app-jollibee [item]="item"></app-jollibee>
+  }
+</div>
